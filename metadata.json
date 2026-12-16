@@ -1,0 +1,8 @@
+{
+  "name": "VELTRÉ",
+  "description": "VELTRÉ — Boutique digital de relojería y perfumería en Honduras. TIEMPO. AROMA. ELEGANCIA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
